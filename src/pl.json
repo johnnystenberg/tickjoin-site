@@ -4,7 +4,7 @@
   "name": "Polski",
   "title": "Tickjoin – Już nigdy nie przegapisz spotkania",
   "description": "Tickjoin włącza alarm tuż przed spotkaniem – nawet w trybie cichym – i jednym stuknięciem dołącza do Teams, Zoom, Meet lub Webex. Na iPhone’a, Maca i Androida.",
-  "badge": "Już na Androida – wkrótce na iPhone’a i Maca",
+  "badge": "Już na iPhone’a, Maca i Androida",
   "hero_title": "Już nigdy nie przegapisz spotkania.",
   "hero_text": "Tickjoin włącza alarm tuż przed spotkaniem – nawet w trybie cichym – i jednym stuknięciem dołącza do Teams, Zoom, Meet lub Webex.",
   "hero_note": "Działa z Microsoft 365, Kalendarzem Google i kalendarzami na Twoim iPhonie lub Macu.",
@@ -141,6 +141,5 @@
   "language": "Język",
   "shot_alt": "Zrzut ekranu Tickjoin:",
   "cta_play": "Pobierz z Google Play",
-  "cta_notify": "Powiadom mnie o wersji na iPhone’a i Maca",
-  "notify_subject": "Dajcie znać, gdy Tickjoin będzie na iPhone’a i Maca"
+  "cta_app_store": "Pobierz z App Store"
 }

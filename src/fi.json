@@ -4,7 +4,7 @@
   "name": "Suomi",
   "title": "Tickjoin – Älä enää koskaan myöhästy kokouksesta",
   "description": "Tickjoin soittaa hälytyksen juuri ennen kokousta – myös äänettömässä tilassa – ja liittää sinut Teamsiin, Zoomiin, Meetiin tai Webexiin yhdellä napautuksella. iPhonelle, Macille ja Androidille.",
-  "badge": "Nyt Androidille – pian iPhonelle ja Macille",
+  "badge": "Nyt iPhonelle, Macille ja Androidille",
   "hero_title": "Älä enää koskaan myöhästy kokouksesta.",
   "hero_text": "Tickjoin soittaa hälytyksen juuri ennen kokousta – myös äänettömässä tilassa – ja liittää sinut Teamsiin, Zoomiin, Meetiin tai Webexiin yhdellä napautuksella.",
   "hero_note": "Toimii Microsoft 365:n, Google Kalenterin ja iPhonesi tai Macisi kalenterien kanssa.",
@@ -141,6 +141,5 @@
   "language": "Kieli",
   "shot_alt": "Kuvakaappaus Tickjoinista:",
   "cta_play": "Hanki Google Playsta",
-  "cta_notify": "Kerro, kun se tulee iPhonelle ja Macille",
-  "notify_subject": "Kertokaa, kun Tickjoin tulee iPhonelle ja Macille"
+  "cta_app_store": "Lataa App Storesta"
 }
