@@ -4,7 +4,7 @@
   "name": "Français",
   "title": "Tickjoin – Ne manquez plus jamais une réunion",
   "description": "Tickjoin déclenche une alarme juste avant votre réunion – même en mode silencieux – et vous permet de rejoindre Teams, Zoom, Meet ou Webex d’un seul toucher. Pour iPhone, Mac et Android.",
-  "badge": "Disponible sur Android – bientôt sur iPhone et Mac",
+  "badge": "Disponible sur iPhone, Mac et Android",
   "hero_title": "Ne manquez plus jamais une réunion.",
   "hero_text": "Tickjoin déclenche une alarme juste avant votre réunion – même en mode silencieux – et vous fait rejoindre Teams, Zoom, Meet ou Webex d’un seul toucher.",
   "hero_note": "Compatible avec Microsoft 365, Google Agenda et les calendriers de votre iPhone ou Mac.",
@@ -141,6 +141,5 @@
   "language": "Langue",
   "shot_alt": "Capture d’écran de Tickjoin :",
   "cta_play": "Disponible sur Google Play",
-  "cta_notify": "Être prévenu pour iPhone et Mac",
-  "notify_subject": "Prévenez-moi quand Tickjoin sortira sur iPhone et Mac"
+  "cta_app_store": "Télécharger dans l’App Store"
 }

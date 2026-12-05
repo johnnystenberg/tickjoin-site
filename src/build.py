@@ -26,7 +26,9 @@ PLATFORM_SHOTS = {
 }
 
 
-# Tickjoin i Google Play. iPhone och Mac är inte släppta än, så knappen bredvid ber om besked för dem.
+# Tickjoin i butikerna. App Store-länken är samma för iPhone och Mac (universellt köp) och leder till
+# besökarens lands butik.
+APP_STORE_URL = "https://apps.apple.com/app/id6819066847"
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.tickjoin.app"
 
 
@@ -80,13 +82,12 @@ def render(t, languages, template):
         targets.setdefault("pt", targets["pt-br"])  # Portugisiska från Portugal får hellre Brasilien än engelska.
     paths = json.dumps(targets, separators=(",", ":"))
     hero_shot = shot("next", t["screens"][0][1], "phone hero-phone").replace(' loading="lazy"', ' fetchpriority="high"')
-    notify = f'mailto:support@tickjoin.com?subject={esc(t["notify_subject"]).replace(" ", "%20")}'
 
     values = {
         "lang": lang, "title": esc(t["title"]), "description": esc(t["description"]), "alternates": alternates,
         "base": base, "redirect": "true" if t["path"] == "/" else "false",
         "badge": esc(t["badge"]), "hero_title": esc(t["hero_title"]), "hero_text": esc(t["hero_text"]),
-        "hero_note": esc(t["hero_note"]), "cta_notify": esc(t["cta_notify"]), "notify": notify,
+        "hero_note": esc(t["hero_note"]), "cta_app_store": esc(t["cta_app_store"]), "app_store": APP_STORE_URL,
         "cta_play": esc(t["cta_play"]), "play": PLAY_URL, "hero_shot": hero_shot, "pillars": pillars,
         "platforms_title": esc(t["platforms_title"]), "platforms_text": esc(t["platforms_text"]), "platforms": platforms,
         "gallery_title": esc(t["gallery_title"]), "gallery_text": esc(t["gallery_text"]), "gallery": gallery,

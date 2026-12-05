@@ -4,7 +4,7 @@
   "name": "English",
   "title": "Tickjoin – Never miss a meeting again",
   "description": "Tickjoin sounds an alarm right before your meeting – even in Silent Mode – and joins Teams, Zoom, Meet or Webex with one tap. For iPhone, Mac and Android.",
-  "badge": "Out now on Android – coming soon to iPhone and Mac",
+  "badge": "Out now on iPhone, Mac and Android",
   "hero_title": "Never miss a meeting again.",
   "hero_text": "Tickjoin sounds an alarm right before your meeting – even in Silent Mode – and joins Teams, Zoom, Meet or Webex with one tap.",
   "hero_note": "Works with Microsoft 365, Google Calendar and the calendars on your iPhone or Mac.",
@@ -141,6 +141,5 @@
   "language": "Language",
   "shot_alt": "Tickjoin screenshot:",
   "cta_play": "Get it on Google Play",
-  "cta_notify": "Notify me for iPhone and Mac",
-  "notify_subject": "Tell me when Tickjoin is on iPhone and Mac"
+  "cta_app_store": "Download on the App Store"
 }
